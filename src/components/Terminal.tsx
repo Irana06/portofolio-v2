@@ -146,7 +146,7 @@ let nextId = 0;
 
 /** The fake "rm -v" output for the snap joke, built from this site's own sections and projects. */
 function snapLog(): string[] {
-  const site = "/var/www/yushika.my.id";
+  const site = "/var/www/founder.miravatech.dev";
   return [
     `removed '${site}/index.html'`,
     ...projects.map((p) => `removed directory '${site}/projects/${p.slug}'`),

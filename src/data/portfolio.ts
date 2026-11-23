@@ -138,7 +138,7 @@ export const projects: Project[] = [
     name: "Otosora",
     year: "2026",
     status: "in-progress",
-    context: "own product, Shicomp (my business)",
+    context: "own product, Miravatech (my business)",
     summary:
       "Ad-free Android music player (Flutter): songs on the phone, YouTube Music streaming, and downloads in one app.",
     work: [
@@ -179,7 +179,7 @@ export const projects: Project[] = [
     name: "Monshika",
     year: "2026",
     status: "finished",
-    context: "own product, Shicomp (my business)",
+    context: "own product, Miravatech (my business)",
     summary: "Personal finance app (Flutter). Data stays on the phone, with an optional encrypted backup.",
     work: [
       "Local-first data in SQLite (Drift): works offline, with CSV/Excel/PDF export and CSV import",
