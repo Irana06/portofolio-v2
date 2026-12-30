@@ -26,7 +26,7 @@ export const profile = {
   location: "Sleman, Yogyakarta",
   email: "kirainova11@gmail.com",
   phone: "+62 857-2584-1667",
-  website: "yushika.my.id",
+  website: "founder.miravatech.dev",
   portrait,
   photoCv,
   cvFile,
