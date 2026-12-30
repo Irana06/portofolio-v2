@@ -25,7 +25,7 @@ export const profile = {
   role: "Full-stack developer, backend focus",
   location: "Sleman, Yogyakarta",
   email: "kirainova11@gmail.com",
-  phone: "+62 857-2584-1667",
+  phone: "+62 822-3336-5018",
   website: "founder.miravatech.dev",
   portrait,
   photoCv,
@@ -45,7 +45,7 @@ export const contactLinks: ContactLink[] = [
   { label: "GitHub", handle: "Irana06", href: "https://github.com/Irana06" },
   { label: "LinkedIn", handle: "yusuf-novandra", href: "https://www.linkedin.com/in/yusuf-novandra-74705731a" },
   { label: "Telegram", handle: "@Yusufnovaa", href: "https://t.me/Yusufnovaa" },
-  { label: "WhatsApp", handle: "+62 857-2584-1667", href: "https://wa.me/6285725841667" },
+  { label: "WhatsApp", handle: "+62 822-3336-5018", href: "https://wa.me/6282233365018" },
 ];
 
 /** Formspree endpoint used by the contact form */
