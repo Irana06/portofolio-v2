@@ -38,7 +38,7 @@ export const profile = {
     "8 months at CV Genta Sandi Mandiri (GSM Studio) building client websites and Laravel apps, and cleaning up hacked sites. Before that, a 6-month PHP internship at PT Javan Cipta Solusi. Used to working remotely and running several client projects in parallel.",
   ],
   /** Things you're learning right now. Leave empty to hide the line. */
-  learning: ["Go", "Flutter", "Unity"] as string[],
+  learning: ["Go", "Flutter", "Godot (GDScript)"] as string[],
 };
 
 export const contactLinks: ContactLink[] = [
